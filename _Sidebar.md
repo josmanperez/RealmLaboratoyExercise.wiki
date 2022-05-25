@@ -3,3 +3,4 @@
 2. Exercises
    1. [Authentication](https://github.com/josmanperez/RealmLaboratoyExercise/wiki/Exercise-1:-Authentication)
    2. [Open a Realm](https://github.com/josmanperez/RealmLaboratoyExercise/wiki/Exercise-2:-Open-a-Realm)
+   3. [CRUD Operations](https://github.com/josmanperez/RealmLaboratoyExercise/wiki/Exercise-3:-CRUD-Operations)
